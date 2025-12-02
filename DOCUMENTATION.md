@@ -44,3 +44,159 @@ Steps to run:
 ![App Running](https://github.com/niazanas8/sidewalk-detection-android/blob/main/images/RUNNING%204.png)
 
 
+# Section 2 — Code Description
+
+This section describes the structure of the Android project and explains the purpose of each major file.  
+The project follows standard Android Studio organization, with core logic inside the package  
+`com.cs663.visionassist`.
+
+---
+
+## 📁 **1. Java Source Code (`com.cs663.visionassist`)**
+
+### **MainActivity.java**
+- Entry point of the application.
+- Handles the UI buttons (“Capture”, “Play Again”, “Retake Photo”).
+- Manages camera input and routes images to the `ObjectDetector` and `OCRProcessor`.
+- Displays real-time detection overlays and text narration.
+
+### **ObjectDetector.java**
+- Loads and runs the **EfficientDet-Lite0 TFLite model**.
+- Performs object detection inference on bitmap images.
+- Returns bounding boxes, class labels, and confidence scores.
+
+### **OCRProcessor.java**
+- Uses Google ML Kit Text Recognition.
+- Extracts text from images (street names, signs, speed limits, etc.).
+- Passes recognized text to the `NarrationGenerator`.
+
+### **ImageProcessor.java**
+- Handles image pre-processing: scaling, rotation, bitmap conversion.
+- Ensures images match the input size expected by the TFLite model.
+
+### **Detection.java**
+- Data model for holding detection results (bounding box, score, label).
+- Used internally by the detection pipeline.
+
+### **ProcessingResult.java**
+- Combines object detection + OCR text results.
+- Bundles them for display in `ResultsActivity`.
+
+### **ResultsActivity.java**
+- Displays the UI screen after detection completes.
+- Shows bounding boxes over the input image, OCR text, and narration summary.
+
+### **NarrationGenerator.java**
+- Converts detection results into short, accessible English messages.
+- Examples:
+  - “Stop sign ahead.”
+  - “Bench on left.”
+  - “Speed limit is 35.”
+- Ensures narration is ≤ 10–12 words as required.
+
+### **GeminiHelper.java**
+- Integrates Google Gemini API for enhanced narration.
+- Builds prompts, handles API calls, parses responses.
+- Falls back to local narration if Gemini API key is missing.
+
+### **SpatialAnalyzer.java**
+- Determines whether an object is on the left, right, or front.
+- Used by the `NarrationGenerator` for directional descriptions.
+
+---
+
+## 📁 **2. Assets (`app/src/main/assets/`)**
+
+### **efficientdet_lite0.tflite**
+- TensorFlow Lite object detection model used by the app.
+- Detects common sidewalk features: stop signs, benches, poles, speed limit signs, people, etc.
+
+### **labels.txt**
+- Contains the label map for the model (class names in order).
+- Used to convert detection results from index → text.
+
+---
+
+## 📁 **3. XML Layout Files (`app/src/main/res/layout/`)**
+
+### **activity_main.xml**
+- Layout for the camera screen.
+- Contains:
+  - Camera preview
+  - Capture and Gallery buttons
+  - Progress indicator
+
+### **activity_results.xml**
+- Layout for the results screen.
+- Shows:
+  - Input image
+  - Bounding boxes
+  - OCR text output
+  - Narration text
+  - “Play Again” / “Retake Photo” buttons
+
+---
+
+## 📁 **4. Drawable Resources (`res/drawable/`)**
+- Icons and graphic resources (e.g., app launcher icon).
+
+---
+
+## 📁 **5. Values Resources (`res/values/`)**
+
+### **colors.xml**
+- Defines theme colors (primary purple button color, backgrounds, etc.)
+
+### **strings.xml**
+- App text strings.
+
+### **themes.xml**
+- App Material theme styles (light/dark).
+
+---
+
+## 📁 **6. Gradle Scripts**
+
+### **build.gradle (Module: app)**
+- Includes dependencies:
+  - ML Kit Text Recognition
+  - TensorFlow Lite Support
+  - CameraX
+  - Retrofit/OkHttp for Gemini API
+
+### **build.gradle (Project)**
+- Configures project-wide build settings.
+
+### **settings.gradle**
+- Registers the `app` module for Gradle builds.
+
+### **gradle-wrapper.properties**
+- Defines Gradle version.
+
+---
+
+## 📁 **7. Android Manifest (`AndroidManifest.xml`)**
+- Declares permissions:
+  - Camera  
+  - Internet  
+  - Storage  
+- Defines app activities (`MainActivity`, `ResultsActivity`).
+
+---
+
+# Summary
+
+The code follows a modular architecture:
+
+- **MainActivity** handles input.  
+- **ObjectDetector + OCRProcessor** perform inference.  
+- **ProcessingResult** unifies outputs.  
+- **ResultsActivity** displays results.  
+- **NarrationGenerator + GeminiHelper** create spoken feedback.  
+- **EfficientDet-Lite0 + ML Kit** provide detection and OCR.
+
+This structure makes the system maintainable, testable, and optimized for real-time performance on mobile devices.
+
+
+
+
