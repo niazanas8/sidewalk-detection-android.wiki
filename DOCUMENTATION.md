@@ -7,7 +7,7 @@ This section documents how to download, unzip, open, and run the Android applica
 ## Screenshot 1.1 — Canvas Zip Upload (Project 2 Submission)
 This screenshot shows my Android project ZIP file uploaded to Canvas.
 
-![Canvas Upload](https://github.com/niazanas8/sidewalk-detection-android/blob/main/images/Android%20Studio%20open.png)
+![Canvas Upload](https://github.com/niazanas8/sidewalk-detection-android/blob/main/images/CANVAS%20UPLOAD.png)
 
 ---
 
@@ -15,7 +15,7 @@ This screenshot shows my Android project ZIP file uploaded to Canvas.
 After downloading the ZIP from Canvas, I unzipped it into a folder named **temp**.
 The directory structure of the Android Studio project is shown below.
 
-![Temp Directory](../images/temp_directory.png)
+![Temp Directory](https://github.com/niazanas8/sidewalk-detection-android/blob/main/images/TEMP%20FOLDER%20UNZIPPED.png)
 
 ---
 
@@ -26,7 +26,7 @@ Steps:
 3. Select the **temp** folder
 4. Allow Gradle to sync
 
-![Android Studio Open](../images/android_studio_open.png)
+![Android Studio Open](https://github.com/niazanas8/sidewalk-detection-android/blob/main/images/Android%20Studio%20open.png)
 
 ---
 
@@ -38,6 +38,9 @@ Steps to run:
 4. Capture or load image
 5. App displays object detection, OCR text, and narration
 
-![App Running](../images/app_running.png)
+![App Running](https://github.com/niazanas8/sidewalk-detection-android/blob/main/images/RUNNING%201.png)
+![App Running](https://github.com/niazanas8/sidewalk-detection-android/blob/main/images/RUNNING%202.png)
+![App Running](https://github.com/niazanas8/sidewalk-detection-android/blob/main/images/RUNNING%203.png)
+![App Running](https://github.com/niazanas8/sidewalk-detection-android/blob/main/images/RUNNING%204.png)
 
 
