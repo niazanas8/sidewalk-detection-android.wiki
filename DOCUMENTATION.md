@@ -215,7 +215,7 @@ The following screenshot shows the application successfully launched on a Pixel 
 **FIGURE 3.1a:**  
 ![Launch Screen](https://github.com/niazanas8/sidewalk-detection-android/blob/main/images/RUNNING%201.png)
 
-(Upload your app-start screenshot as `app_launch.png`)
+
 
 ---
 
@@ -234,7 +234,7 @@ This screenshot shows the image inside the app before detection is finalized.
 **FIGURE 3.2a:**  
 ![Active Image](https://github.com/niazanas8/sidewalk-detection-android/blob/main/images/imagesbefore.jpg)
 
-(Replace with your screenshot — for example the STOP SIGN or PUSH BUTTON image before narration.)
+
 
 ---
 
@@ -251,7 +251,7 @@ The screenshot below shows bounding boxes, OCR overlays, and a generated narrati
 **FIGURE 3.2b:**  
 ![Results Output](https://github.com/niazanas8/sidewalk-detection-android/blob/main/images/RUNNING%203.png)
 
-(Replace with your screenshot of detection results — e.g., STOP sign, Speed Limit 35, Walk Signal, etc.)
+
 
 ---
 
