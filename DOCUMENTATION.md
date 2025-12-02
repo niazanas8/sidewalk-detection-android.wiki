@@ -199,4 +199,69 @@ This structure makes the system maintainable, testable, and optimized for real-t
 
 
 
+# Section 3 — Testing
+
+This section demonstrates the Android application running on an emulator/device.  
+Screenshots show the starting interface, image selection/capture, and the resulting detection/OCR/narration output.
+
+---
+
+## Section 3.1 — Starting the Application
+
+### Screenshot 3.1a — App Icon and Launch Screen
+
+The following screenshot shows the application successfully launched on a Pixel 6 emulator:
+
+**FIGURE 3.1a:**  
+![Launch Screen](https://github.com/niazanas8/sidewalk-detection-android/blob/main/images/RUNNING%201.png)
+
+(Upload your app-start screenshot as `app_launch.png`)
+
+---
+
+## Section 3.2 — Using the Application
+
+The user may either (1) capture an image with the camera or (2) select an image from the gallery.  
+The screenshots below show typical usage.
+
+---
+
+### Screenshot 3.2a — Active Image Loaded into App
+
+The user has selected or captured an image.  
+This screenshot shows the image inside the app before detection is finalized.
+
+**FIGURE 3.2a:**  
+![Active Image](https://github.com/niazanas8/sidewalk-detection-android/blob/main/images/imagesbefore.jpg)
+
+(Replace with your screenshot — for example the STOP SIGN or PUSH BUTTON image before narration.)
+
+---
+
+### Screenshot 3.2b — Detection + OCR + Narration Output
+
+The app performs:
+
+- EfficientDet-Lite0 object detection  
+- ML Kit OCR text extraction  
+- Narration generation (local or Gemini-based)
+
+The screenshot below shows bounding boxes, OCR overlays, and a generated narration message.
+
+**FIGURE 3.2b:**  
+![Results Output](https://github.com/niazanas8/sidewalk-detection-android/blob/main/images/RUNNING%203.png)
+
+(Replace with your screenshot of detection results — e.g., STOP sign, Speed Limit 35, Walk Signal, etc.)
+
+---
+
+# Summary of App Behavior During Testing
+
+- The app successfully loads and processes images.  
+- TFLite model inference runs smoothly on-device.  
+- OCR extracts text accurately for street signs and instructions.  
+- Narration generator provides clear, concise guidance.  
+- Emulator/device performance is stable and real-time.  
+
+
 
