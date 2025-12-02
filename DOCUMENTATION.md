@@ -264,4 +264,21 @@ The screenshot below shows bounding boxes, OCR overlays, and a generated narrati
 - Emulator/device performance is stable and real-time.  
 
 
+# Section 4 — Comments
+
+Overall, the application performs reliably across a wide variety of sidewalk scenarios.  
+Below are comments regarding system performance and known limitations:
+
+- OCR accuracy is very strong on clear, high-contrast text (STOP, WALK, SPEED LIMIT signs) but may misread stylized fonts or blurred text.
+- Object detection works well for common sidewalk objects (signs, benches, hydrants, bikes, people).  
+- Narration is consistently clear and under 12 words as required.
+- Running on emulator is slightly slower than a real device, but still functional.
+- Occasional false positives can occur in highly cluttered images.
+- If internet/Gemini API is not available, narration gracefully falls back to local generation.
+- Camera image brightness can affect OCR; using Gallery images improves stability.
+
+There are no critical bugs preventing normal operation.  
+The application meets all functional requirements of the project.
+
+
 
