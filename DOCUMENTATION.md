@@ -7,7 +7,7 @@ This section documents how to download, unzip, open, and run the Android applica
 ## Screenshot 1.1 — Canvas Zip Upload (Project 2 Submission)
 This screenshot shows my Android project ZIP file uploaded to Canvas.
 
-![Canvas Upload](../images/canvas_upload.png)
+![Canvas Upload](https://github.com/niazanas8/sidewalk-detection-android/blob/main/images/Android%20Studio%20open.png)
 
 ---
 
