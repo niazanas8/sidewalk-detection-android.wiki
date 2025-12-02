@@ -232,7 +232,7 @@ The user has selected or captured an image.
 This screenshot shows the image inside the app before detection is finalized.
 
 **FIGURE 3.2a:**  
-![Active Image](https://github.com/niazanas8/sidewalk-detection-android/blob/main/images/imagesbefore.jpg)
+![Active Image](https://github.com/niazanas8/sidewalk-detection-android/blob/main/images/images%20inside%20.png)
 
 
 
